@@ -26,6 +26,16 @@ window.SITE = {
       "name": "X (Twitter)@xhxhvip",
       "icon": "x",
       "url": "https://x.com/xhxhvip"
+    },
+    {
+      "name": "微博主页",
+      "icon": "weibo",
+      "url": "https://weibo.com/u/3205039867"
+    },
+    {
+      "name": "哔哩哔哩主页",
+      "icon": "bilibili",
+      "url": "https://space.bilibili.com/75767314"
     }
   ],
   "sites": [

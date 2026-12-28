@@ -44,7 +44,7 @@
   }
 
   var SOCIAL_ICONS = [
-    ["x", "X"], ["mail", "邮箱"], ["wechat", "微信"], ["github", "GitHub"], ["link", "链接"], ["rss", "RSS"]
+    ["x", "X"], ["mail", "邮箱"], ["wechat", "微信"], ["weibo", "微博"], ["bilibili", "哔哩哔哩"], ["github", "GitHub"], ["link", "链接"], ["rss", "RSS"]
   ];
   var SITE_ICONS = [
     ["bookmark", "书签"], ["weread", "书本 / 阅读"], ["toolbox", "工具箱"], ["pen", "笔 / 笔记"],
