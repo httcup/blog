@@ -40,14 +40,14 @@ window.SITE = {
   ],
   "sites": [
     {
-      "name": "书签收藏",
+      "name": "小胡的书签",
       "icon": "bookmark",
       "url": "https://xhxh.vip/"
     },
     {
-      "name": "阅读记录",
-      "icon": "weread",
-      "url": "https://book.139t.cn/"
+      "name": "随手记",
+      "icon": "pen",
+      "url": "https://n.139t.cn"
     },
     {
       "name": "工具箱",
@@ -55,9 +55,9 @@ window.SITE = {
       "url": "https://139t.cn"
     },
     {
-      "name": "随手记",
-      "icon": "pen",
-      "url": "https://n.139t.cn"
+      "name": "阅读记录",
+      "icon": "weread",
+      "url": "https://book.139t.cn/"
     },
     {
       "name": "字帖工坊",
