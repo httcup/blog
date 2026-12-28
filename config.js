@@ -80,5 +80,5 @@ window.SITE = {
       "url": "https://time.139t.cn/"
     }
   ],
-  "footer": "© 2026 小胡小胡"
+  "footer": "© 2026 小胡小胡 xhxh.net"
 };
