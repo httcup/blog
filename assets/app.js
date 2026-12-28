@@ -197,10 +197,10 @@
       return '<a class="social-icon" href="' + esc(s.url) + '"' + ext +
         ' title="' + esc(s.name) + '" aria-label="' + esc(s.name) + '">' + icon + "</a>";
     }).join("");
-    // 「发送信息」入口：点开卡片弹窗，直接发到站主的消息 webhook
+    // 「发送信息」入口：放在最左第一个，点开卡片弹窗直接发到站主的消息 webhook
     var msgBtn = '<button type="button" class="social-icon" id="msg-open" data-msg-open title="发送信息" aria-label="发送信息">' +
       ICONS.message + "</button>";
-    return '<div class="profile-social">' + items + msgBtn + "</div>";
+    return '<div class="profile-social">' + msgBtn + items + "</div>";
   }
 
   function sitesCard() {
