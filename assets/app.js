@@ -1214,7 +1214,13 @@
     function open() {
       ensurePanel();
       var url = location.href.split("#")[0];
-      $("#share-url").textContent = url;
+      // 展示用的链接解码成中文，避免满屏 %E6%9C%88 之类的转义；复制时仍用原始可用链接
+      var pretty = url;
+      try { pretty = decodeURI(url); } catch (e) {}
+      var urlEl = $("#share-url");
+      urlEl.textContent = pretty;
+      urlEl.title = pretty;
+      urlEl.setAttribute("data-full", url);
       var img = $("#share-qr-img");
       try {
         if (window.qrcode) {
@@ -1233,7 +1239,8 @@
     }
 
     function copyLink() {
-      var text = $("#share-url").textContent;
+      var el = $("#share-url");
+      var text = el.getAttribute("data-full") || el.textContent;
       var done = function () { say("链接已复制"); };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(done, fallback);

@@ -334,7 +334,9 @@ button { font: inherit; }
   display: grid;
   place-items: center;
   padding: 20px;
-  background: rgba(20, 20, 22, .42);
+  background: rgba(20, 20, 22, .58);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
 }
 .share-mask[hidden] { display: none; }
 .share-card {
@@ -376,11 +378,15 @@ button { font: inherit; }
 .share-qr img { width: 158px; height: 158px; image-rendering: pixelated; }
 .share-url {
   margin: 12px 0 14px;
+  padding: 0 2px;
   font-size: 11px;
   line-height: 1.6;
   color: var(--muted);
   text-align: center;
-  word-break: break-all;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: default;
 }
 .share-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .share-actions button {
